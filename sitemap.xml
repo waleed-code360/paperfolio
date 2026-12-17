@@ -1,2 +1,18 @@
-<?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://paperfolio.netlify.app/blog/combine-phone-photos/</loc></url><url><loc>https://paperfolio.netlify.app/blog/receipt-pdf-for-expenses/</loc></url><url><loc>https://paperfolio.netlify.app/blog/reduce-photo-pdf-size/</loc></url><url><loc>https://paperfolio.netlify.app/blog/jpg-to-pdf-iphone/</loc></url><url><loc>https://paperfolio.netlify.app/blog/whatsapp-images-to-pdf/</loc></url><url><loc>https://paperfolio.netlify.app/blog/screenshots-to-pdf/</loc></url><url><loc>https://paperfolio.netlify.app/blog/scan-documents-android/</loc></url><url><loc>https://paperfolio.netlify.app/blog/receipts-for-email/</loc></url><url><loc>https://paperfolio.netlify.app/blog/how-to-take-pdf-on-android/</loc></url><url><loc>https://paperfolio.netlify.app/blog/</loc></url><url><loc>https://paperfolio.netlify.app/</loc></url><url><loc>https://paperfolio.netlify.app/about/</loc></url><url><loc>https://paperfolio.netlify.app/privacy/</loc></url><url><loc>https://paperfolio.netlify.app/terms/</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://paperfolio.netlify.app/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://paperfolio.netlify.app/blog/</loc></url>
+  <url><loc>https://paperfolio.netlify.app/blog/how-to-take-pdf-on-android/</loc></url>
+  <url><loc>https://paperfolio.netlify.app/blog/scan-documents-android/</loc></url>
+  <url><loc>https://paperfolio.netlify.app/blog/combine-phone-photos/</loc></url>
+  <url><loc>https://paperfolio.netlify.app/blog/receipt-pdf-for-expenses/</loc></url>
+  <url><loc>https://paperfolio.netlify.app/blog/reduce-photo-pdf-size/</loc></url>
+  <url><loc>https://paperfolio.netlify.app/blog/jpg-to-pdf-iphone/</loc></url>
+  <url><loc>https://paperfolio.netlify.app/blog/whatsapp-images-to-pdf/</loc></url>
+  <url><loc>https://paperfolio.netlify.app/blog/screenshots-to-pdf/</loc></url>
+  <url><loc>https://paperfolio.netlify.app/blog/receipts-for-email/</loc></url>
+  <url><loc>https://paperfolio.netlify.app/about/</loc></url>
+  <url><loc>https://paperfolio.netlify.app/contact/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://paperfolio.netlify.app/privacy/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://paperfolio.netlify.app/terms/</loc></url>
+</urlset>
